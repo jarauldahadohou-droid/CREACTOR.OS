@@ -1,0 +1,6 @@
+{
+  "name": "OFM Creator Hub",
+  "description": "A planning and database platform to generate and manage creator marketing profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
